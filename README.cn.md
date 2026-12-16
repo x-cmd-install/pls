@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-pls is a prettier and powerful ls(1) for the pros.
+pls is a prettier and powerful ls(1) for the pros, designed to spark joy.
 
 [![x-cmd/install — pls Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/pls.svg?lang=zh)](https://x-cmd.com/install/pls)
 
@@ -37,22 +37,22 @@ x install pls
 
 ## 流行度
 
-- **Star**: 975 · **Fork**: 34 · **开放 issue**: 56 · **贡献者**: 9
+- **Star**: 976 · **Fork**: 34 · **开放 issue**: 57 · **贡献者**: 9
 
 ## 累计统计
 
-- **发布数**: 14 · **已合并 PR**: 44 · **开放 PR**: 2 · **已关闭 issue**: 42 · **开放 issue**: 14 · **提交数**: 549
+- **发布数**: 14 · **已合并 PR**: 44 · **开放 PR**: 2 · **已关闭 issue**: 42 · **开放 issue**: 15 · **提交数**: 549
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 0 | 3 | 1 | 1 | 0 | 4 |
-| 90d | 2026-09-16 | 0 | 3 | 1 | 1 | 0 | 4 |
-| last180d | 2026-06-18 | 1 | 5 | 1 | 2 | 0 | 114 |
-| 360d | 2025-12-20 | 5 | 20 | 1 | 2 | 1 | 177 |
-| last720d | 2024-12-25 | 5 | 21 | 2 | 3 | 5 | 220 |
+| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-17 | 0 | 3 | 1 | 1 | 1 | 4 |
+| 90d | 2026-09-17 | 0 | 3 | 1 | 1 | 1 | 4 |
+| last180d | 2026-06-19 | 1 | 5 | 1 | 2 | 1 | 114 |
+| 360d | 2025-12-21 | 5 | 20 | 1 | 2 | 2 | 177 |
+| last720d | 2024-12-26 | 5 | 21 | 2 | 3 | 6 | 220 |
 
 ## 改进这些数据
 
@@ -63,4 +63,4 @@ pls 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T21:48:13Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T12:32:09Z._

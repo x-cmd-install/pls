@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-pls is a prettier and powerful ls(1) for the pros.
+pls is a prettier and powerful ls(1) for the pros, designed to spark joy.
 
 [![x-cmd/install — pls Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/pls.svg)](https://x-cmd.com/install/pls)
 
@@ -37,22 +37,22 @@ Total: **11,884** lines of code across **112** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 975 · **Forks**: 34 · **Open issues**: 56 · **Contributors**: 9
+- **Stars**: 976 · **Forks**: 34 · **Open issues**: 57 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 44 · **Open PRs**: 2 · **Closed issues**: 42 · **Open issues**: 14 · **Commits**: 549
+- **Releases**: 14 · **Merged PRs**: 44 · **Open PRs**: 2 · **Closed issues**: 42 · **Open issues**: 15 · **Commits**: 549
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 0 | 3 | 1 | 1 | 0 | 4 |
-| 90d | 2026-09-16 | 0 | 3 | 1 | 1 | 0 | 4 |
-| last180d | 2026-06-18 | 1 | 5 | 1 | 2 | 0 | 114 |
-| 360d | 2025-12-20 | 5 | 20 | 1 | 2 | 1 | 177 |
-| last720d | 2024-12-25 | 5 | 21 | 2 | 3 | 5 | 220 |
+| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-17 | 0 | 3 | 1 | 1 | 1 | 4 |
+| 90d | 2026-09-17 | 0 | 3 | 1 | 1 | 1 | 4 |
+| last180d | 2026-06-19 | 1 | 5 | 1 | 2 | 1 | 114 |
+| 360d | 2025-12-21 | 5 | 20 | 1 | 2 | 2 | 177 |
+| last720d | 2024-12-26 | 5 | 21 | 2 | 3 | 6 | 220 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for pls lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:48:12Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:32:09Z._
